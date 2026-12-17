@@ -1,0 +1,14 @@
+{
+  "kind": "url",
+  "url": "https://example.com/?tokenizer=bert-base-uncased&stateful=true&keyboard=us",
+  "name": "safe-tokenizer",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

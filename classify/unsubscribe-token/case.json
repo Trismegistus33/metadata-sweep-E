@@ -1,0 +1,15 @@
+{
+  "kind": "param",
+  "param": "unsubscribe",
+  "value": "u_7f3a9c2e4b6d8f0a1c3e5g7i9k1m3o5q",
+  "name": "unsubscribe-token",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

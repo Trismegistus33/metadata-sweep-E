@@ -1,0 +1,17 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "header.leak",
+      "severity": "high",
+      "param": "x-mailgun-recipient",
+      "rule": "header.esp"
+    }
+  ],
+  "no_raw": [
+    "alice@example.com"
+  ],
+  "name": "header-esp",
+  "kind": "header"
+}

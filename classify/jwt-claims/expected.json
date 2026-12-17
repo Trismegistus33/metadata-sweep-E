@@ -1,0 +1,44 @@
+{
+  "min_findings": 5,
+  "max_findings": 9,
+  "expected": [
+    {
+      "category": "secret.literal",
+      "severity": "critical",
+      "param": "foo",
+      "rule": "value.secret.jwt",
+      "detailIncludes": "expires 2033"
+    },
+    {
+      "category": "pii",
+      "severity": "medium",
+      "param": "foo",
+      "rule": "value.jwt.claim.email"
+    },
+    {
+      "category": "redirect",
+      "severity": "high",
+      "param": "foo",
+      "rule": "value.jwt.claim.redirect",
+      "host": "app.example.com"
+    },
+    {
+      "category": "id.opaque",
+      "severity": "low",
+      "param": "foo",
+      "rule": "value.jwt.claim.subject"
+    },
+    {
+      "category": "id.opaque",
+      "severity": "info",
+      "param": "foo",
+      "rule": "value.jwt.claim.scope"
+    }
+  ],
+  "no_raw": [
+    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTQ4MjEiLCJlbWFpbCI6ImFsaWNlQGV4YW1wbGUuY29tIiwicmVkaXJlY3RfdXJpIjoiaHR0cHM6Ly9hcHAuZXhhbXBsZS5jb20vY2I_bmV4dD0xIiwic2NvcGUiOiJvcGVuaWQgcHJvZmlsZSBlbWFpbCIsImF1ZCI6Im1haWwtYXBwIiwiaXNzIjoiaHR0cHM6Ly9pc3N1ZXIuZXhhbXBsZS5jb20iLCJjbGllbnRfaWQiOiJtYWlsLWFwcC13ZWIiLCJleHAiOjIwMDAwMDAwMDB9.c2lnbmF0dXJlMTIzNDU2Nzg5MGFiY2RlZg",
+    "alice@example.com"
+  ],
+  "name": "jwt-claims",
+  "kind": "param"
+}

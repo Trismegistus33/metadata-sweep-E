@@ -1,0 +1,17 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "pii",
+      "severity": "medium",
+      "param": "email",
+      "rule": "value.pii.email"
+    }
+  ],
+  "no_raw": [
+    "alice@example.com"
+  ],
+  "name": "email-pii",
+  "kind": "param"
+}

@@ -1,0 +1,31 @@
+{
+  "min_findings": 3,
+  "max_findings": 5,
+  "expected": [
+    {
+      "category": "cloud.signed",
+      "severity": "critical",
+      "param": "Signature",
+      "rule": "param.cloud.signed",
+      "host": "d111.cloudfront.net",
+      "titleIncludes": "CloudFront"
+    },
+    {
+      "category": "cloud.signed",
+      "severity": "critical",
+      "param": "Key-Pair-Id",
+      "rule": "param.cloud.signed"
+    },
+    {
+      "category": "cloud.signed",
+      "severity": "critical",
+      "param": "Policy",
+      "rule": "param.cloud.signed"
+    }
+  ],
+  "no_raw": [
+    "AbCdEfGhIjKlMnOpQrStUvWxYz0123456789AbCdEfGhIjKlMnOpQrStUvWxYz=="
+  ],
+  "name": "cloudfront-signed",
+  "kind": "url"
+}

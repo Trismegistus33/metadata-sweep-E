@@ -1,0 +1,17 @@
+{
+  "kind": "header",
+  "header": {
+    "name": "Cookie",
+    "value": "session=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyLTQ4MjEifQ.c2lnbmF0dXJlMTIzNDU2Nzg5MA; theme=dark"
+  },
+  "name": "header-cookie",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

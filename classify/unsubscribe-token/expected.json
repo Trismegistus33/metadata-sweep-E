@@ -1,0 +1,22 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "email.action",
+      "severity": "high",
+      "param": "unsubscribe",
+      "rule": "param.email.action"
+    }
+  ],
+  "absent": [
+    {
+      "category": "id.opaque"
+    }
+  ],
+  "no_raw": [
+    "u_7f3a9c2e4b6d8f0a1c3e5g7i9k1m3o5q"
+  ],
+  "name": "unsubscribe-token",
+  "kind": "param"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "header",
+  "header": {
+    "name": "X-Mailgun-Recipient",
+    "value": "alice@example.com"
+  },
+  "name": "header-esp",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

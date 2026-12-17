@@ -1,0 +1,17 @@
+{
+  "kind": "header",
+  "header": {
+    "name": "List-Unsubscribe",
+    "value": "<https://lists.example.com/u?t=abc123def456ghi789jkl012mno345pqr&list=news>"
+  },
+  "name": "header-unsubscribe",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

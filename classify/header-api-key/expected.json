@@ -1,0 +1,17 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "header.leak",
+      "severity": "critical",
+      "param": "x-api-key",
+      "rule": "header.auth-key"
+    }
+  ],
+  "no_raw": [
+    "not-a-real-key-12345"
+  ],
+  "name": "header-api-key",
+  "kind": "header"
+}

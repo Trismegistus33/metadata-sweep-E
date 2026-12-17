@@ -1,0 +1,18 @@
+{
+  "min_findings": 1,
+  "max_findings": 3,
+  "expected": [
+    {
+      "category": "header.leak",
+      "severity": "critical",
+      "param": "cookie",
+      "rule": "header.cookie",
+      "titleIncludes": "Session cookie"
+    }
+  ],
+  "no_raw": [
+    "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyLTQ4MjEifQ.c2lnbmF0dXJlMTIzNDU2Nzg5MA"
+  ],
+  "name": "header-cookie",
+  "kind": "header"
+}

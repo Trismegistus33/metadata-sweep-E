@@ -1,0 +1,17 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "pii",
+      "severity": "high",
+      "param": "(value)",
+      "rule": "value.pii.coords"
+    }
+  ],
+  "no_raw": [
+    "37.7749,-122.4194"
+  ],
+  "name": "value-coords",
+  "kind": "value"
+}

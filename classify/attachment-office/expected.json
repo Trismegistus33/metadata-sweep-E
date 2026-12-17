@@ -1,0 +1,18 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "attachment.risk",
+      "severity": "high",
+      "param": "Relationship",
+      "rule": "attachment.office.external",
+      "host": "drive.example.com"
+    }
+  ],
+  "no_raw": [
+    "https://drive.example.com/template.dotm"
+  ],
+  "name": "attachment-office",
+  "kind": "attachment"
+}

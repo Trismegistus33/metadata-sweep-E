@@ -1,0 +1,30 @@
+{
+  "min_findings": 3,
+  "max_findings": 3,
+  "expected": [
+    {
+      "category": "auth.token",
+      "severity": "critical",
+      "param": "token",
+      "rule": "param.auth.token"
+    },
+    {
+      "category": "auth.token",
+      "severity": "critical",
+      "param": "token",
+      "rule": "param.auth.token"
+    },
+    {
+      "category": "param.anomaly",
+      "severity": "info",
+      "param": "token",
+      "rule": "param.duplicate"
+    }
+  ],
+  "no_raw": [
+    "Zx9k2Lm8Qp4Rt7Vw1Yb3Nc6Hd5Jf0Gs2Ae",
+    "Qw8m4Np2Rt6Vx0Yz3Ab5Cd7Ef9Gh1Jk3Lm"
+  ],
+  "name": "duplicate-params",
+  "kind": "url"
+}

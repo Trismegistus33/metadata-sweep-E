@@ -1,0 +1,20 @@
+{
+  "min_findings": 2,
+  "max_findings": 2,
+  "expected": [
+    {
+      "category": "attachment.risk",
+      "severity": "high",
+      "param": "archive",
+      "rule": "attachment.archive.shortcut"
+    },
+    {
+      "category": "attachment.risk",
+      "severity": "high",
+      "param": "archive",
+      "rule": "attachment.archive.shortcut"
+    }
+  ],
+  "name": "attachment-archive",
+  "kind": "attachment"
+}

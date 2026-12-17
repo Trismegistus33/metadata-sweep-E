@@ -1,0 +1,14 @@
+{
+  "kind": "url",
+  "url": "https://storage.googleapis.com/bucket/file.pdf?GoogleAccessId=svc-123@proj.iam.gserviceaccount.com&Expires=1893456000&Signature=c2lnbmF0dXJlLWZvci1nb29nbGUtY2xvdWQtc3RvcmFnZS1maXh0dXJlLTAxMjM0NTY3ODk=",
+  "name": "gcs-signed",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

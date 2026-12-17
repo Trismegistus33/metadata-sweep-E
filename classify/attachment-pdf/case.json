@@ -1,0 +1,17 @@
+{
+  "kind": "attachment",
+  "attachment": {
+    "kind": "pdf",
+    "content": "%PDF-1.7\n1 0 obj << /OpenAction << /S /URI /URI (https://evil.example/x) >> /URI (https://tracker.example/pixel.gif) >> endobj"
+  },
+  "name": "attachment-pdf",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

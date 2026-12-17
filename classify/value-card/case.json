@@ -1,0 +1,14 @@
+{
+  "kind": "value",
+  "value": "4111 1111 1111 1111",
+  "name": "value-card",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "pii",
+      "severity": "high",
+      "param": "(value)",
+      "rule": "value.pii.iban"
+    }
+  ],
+  "no_raw": [
+    "DE89370400440532013000"
+  ],
+  "name": "value-iban",
+  "kind": "value"
+}

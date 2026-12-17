@@ -1,0 +1,15 @@
+{
+  "kind": "param",
+  "param": "phone",
+  "value": "+14155550123",
+  "name": "phone-pii",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

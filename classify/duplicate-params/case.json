@@ -1,0 +1,14 @@
+{
+  "kind": "url",
+  "url": "https://app.example.com/reset?token=Zx9k2Lm8Qp4Rt7Vw1Yb3Nc6Hd5Jf0Gs2Ae&token=Qw8m4Np2Rt6Vx0Yz3Ab5Cd7Ef9Gh1Jk3Lm",
+  "name": "duplicate-params",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

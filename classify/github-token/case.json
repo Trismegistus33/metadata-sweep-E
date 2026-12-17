@@ -1,0 +1,15 @@
+{
+  "kind": "param",
+  "param": "x",
+  "value": "ghp_1234567890abcdefghijklmnopqrstuvwxyz",
+  "name": "github-token",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

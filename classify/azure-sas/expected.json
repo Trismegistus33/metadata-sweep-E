@@ -1,0 +1,38 @@
+{
+  "min_findings": 5,
+  "max_findings": 8,
+  "expected": [
+    {
+      "category": "cloud.signed",
+      "severity": "critical",
+      "param": "sig",
+      "rule": "param.cloud.signed",
+      "host": "acct.blob.core.windows.net",
+      "detailIncludes": "read"
+    },
+    {
+      "category": "cloud.signed",
+      "severity": "high",
+      "param": "sp",
+      "rule": "param.cloud.signed",
+      "detailIncludes": "allow: read"
+    },
+    {
+      "category": "cloud.signed",
+      "severity": "critical",
+      "param": "se",
+      "rule": "param.cloud.signed",
+      "expires": "2024-12-31 23:59:59 UTC"
+    }
+  ],
+  "absent": [
+    {
+      "category": "id.opaque"
+    }
+  ],
+  "no_raw": [
+    "abCdEfGhIjKlMnOpQrStUvWxYz0123456789+abcDEF="
+  ],
+  "name": "azure-sas",
+  "kind": "url"
+}

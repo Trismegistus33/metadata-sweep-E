@@ -1,0 +1,38 @@
+{
+  "min_findings": 4,
+  "max_findings": 4,
+  "expected": [
+    {
+      "category": "attachment.risk",
+      "severity": "medium",
+      "param": "EMAIL",
+      "rule": "attachment.vcard"
+    },
+    {
+      "category": "attachment.risk",
+      "severity": "medium",
+      "param": "TEL",
+      "rule": "attachment.vcard"
+    },
+    {
+      "category": "attachment.risk",
+      "severity": "medium",
+      "param": "URL",
+      "rule": "attachment.vcard",
+      "host": "example.com"
+    },
+    {
+      "category": "attachment.risk",
+      "severity": "high",
+      "param": "GEO",
+      "rule": "attachment.vcard"
+    }
+  ],
+  "no_raw": [
+    "alice@example.com",
+    "+14155550123",
+    "https://example.com/alice"
+  ],
+  "name": "attachment-vcard",
+  "kind": "attachment"
+}

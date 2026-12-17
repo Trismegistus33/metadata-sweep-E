@@ -1,0 +1,18 @@
+{
+  "kind": "attachment",
+  "attachment": {
+    "kind": "rels",
+    "name": "word/_rels/document.xml.rels",
+    "content": "<?xml version=\"1.0\"?><Relationships><Relationship Id=\"rId9\" Type=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships/attachedTemplate\" Target=\"https://drive.example.com/template.dotm\" TargetMode=\"External\"/></Relationships>"
+  },
+  "name": "attachment-office",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

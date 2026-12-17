@@ -1,0 +1,22 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "id.opaque",
+      "severity": "medium",
+      "param": "id",
+      "rule": "param.id.opaque"
+    }
+  ],
+  "absent": [
+    {
+      "rule": "value.opaque"
+    }
+  ],
+  "no_raw": [
+    "b7Kq2Xm9Pz4Rt8Vw3Yc6Nd1Jf5Gh0Lz2Qs"
+  ],
+  "name": "opaque-id",
+  "kind": "param"
+}

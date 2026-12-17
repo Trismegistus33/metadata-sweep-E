@@ -1,0 +1,18 @@
+{
+  "min_findings": 0,
+  "max_findings": 0,
+  "expected": [],
+  "absent": [
+    {
+      "category": "auth.token"
+    },
+    {
+      "category": "auth.state"
+    },
+    {
+      "category": "pii"
+    }
+  ],
+  "name": "safe-tokenizer",
+  "kind": "url"
+}

@@ -1,0 +1,25 @@
+{
+  "min_findings": 2,
+  "max_findings": 3,
+  "expected": [
+    {
+      "category": "auth.token",
+      "severity": "critical",
+      "param": "code",
+      "rule": "param.auth.token",
+      "host": "auth.example.com"
+    },
+    {
+      "category": "auth.state",
+      "severity": "high",
+      "param": "state",
+      "rule": "param.auth.state",
+      "host": "auth.example.com"
+    }
+  ],
+  "no_raw": [
+    "CSRF-state-9f8e7d6c5b4a3f2e1d0c"
+  ],
+  "name": "oauth-code-state",
+  "kind": "url"
+}

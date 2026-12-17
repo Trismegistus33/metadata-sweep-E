@@ -1,0 +1,14 @@
+{
+  "kind": "url",
+  "url": "https://acct.blob.core.windows.net/private/report.pdf?sv=2022-11-02&st=2024-01-01T00%3A00%3A00Z&se=2024-12-31T23%3A59%3A59Z&sp=r&sr=b&sig=abCdEfGhIjKlMnOpQrStUvWxYz0123456789%2BabcDEF%3D",
+  "name": "azure-sas",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "param",
+  "param": "foo",
+  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTQ4MjEiLCJlbWFpbCI6ImFsaWNlQGV4YW1wbGUuY29tIiwicmVkaXJlY3RfdXJpIjoiaHR0cHM6Ly9hcHAuZXhhbXBsZS5jb20vY2I_bmV4dD0xIiwic2NvcGUiOiJvcGVuaWQgcHJvZmlsZSBlbWFpbCIsImF1ZCI6Im1haWwtYXBwIiwiaXNzIjoiaHR0cHM6Ly9pc3N1ZXIuZXhhbXBsZS5jb20iLCJjbGllbnRfaWQiOiJtYWlsLWFwcC13ZWIiLCJleHAiOjIwMDAwMDAwMDB9.c2lnbmF0dXJlMTIzNDU2Nzg5MGFiY2RlZg",
+  "name": "jwt-claims",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

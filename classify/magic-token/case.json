@@ -1,0 +1,15 @@
+{
+  "kind": "param",
+  "param": "token",
+  "value": "Mgs7K2pQ9xR4tV6wY8zA1bC3dE5fG7hJ",
+  "name": "magic-token",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

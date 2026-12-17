@@ -1,0 +1,14 @@
+{
+  "kind": "url",
+  "url": "https://auth.example.com/callback?code=4%2F0AeanS0bVeryLongAuthorizationCode1234567890&state=CSRF-state-9f8e7d6c5b4a3f2e1d0c",
+  "name": "oauth-code-state",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

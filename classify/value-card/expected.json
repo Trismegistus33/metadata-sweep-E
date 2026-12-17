@@ -1,0 +1,17 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "pii",
+      "severity": "high",
+      "param": "(value)",
+      "rule": "value.pii.card"
+    }
+  ],
+  "no_raw": [
+    "4111 1111 1111 1111"
+  ],
+  "name": "value-card",
+  "kind": "value"
+}

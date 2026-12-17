@@ -1,0 +1,31 @@
+{
+  "min_findings": 3,
+  "max_findings": 4,
+  "expected": [
+    {
+      "category": "attachment.risk",
+      "severity": "high",
+      "param": "OpenAction",
+      "rule": "attachment.pdf.action"
+    },
+    {
+      "category": "attachment.risk",
+      "severity": "medium",
+      "param": "URI",
+      "rule": "attachment.pdf.uri",
+      "host": "tracker.example"
+    },
+    {
+      "category": "attachment.risk",
+      "severity": "medium",
+      "param": "URI",
+      "rule": "attachment.pdf.uri",
+      "host": "evil.example"
+    }
+  ],
+  "no_raw": [
+    "https://tracker.example/pixel.gif"
+  ],
+  "name": "attachment-pdf",
+  "kind": "attachment"
+}

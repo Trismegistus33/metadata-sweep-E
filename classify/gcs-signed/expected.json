@@ -1,0 +1,31 @@
+{
+  "min_findings": 3,
+  "max_findings": 6,
+  "expected": [
+    {
+      "category": "cloud.signed",
+      "severity": "critical",
+      "param": "Signature",
+      "rule": "param.cloud.signed",
+      "host": "storage.googleapis.com",
+      "expires": "2030-01-01 00:00:00 UTC"
+    },
+    {
+      "category": "cloud.signed",
+      "severity": "critical",
+      "param": "Expires",
+      "rule": "param.cloud.signed"
+    },
+    {
+      "category": "pii",
+      "severity": "medium",
+      "param": "GoogleAccessId",
+      "rule": "value.pii.email"
+    }
+  ],
+  "no_raw": [
+    "c2lnbmF0dXJlLWZvci1nb29nbGUtY2xvdWQtc3RvcmFnZS1maXh0dXJlLTAxMjM0NTY3ODk="
+  ],
+  "name": "gcs-signed",
+  "kind": "url"
+}

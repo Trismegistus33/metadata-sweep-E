@@ -1,0 +1,22 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "auth.token",
+      "severity": "critical",
+      "param": "token",
+      "rule": "param.auth.token"
+    }
+  ],
+  "absent": [
+    {
+      "category": "id.opaque"
+    }
+  ],
+  "no_raw": [
+    "Mgs7K2pQ9xR4tV6wY8zA1bC3dE5fG7hJ"
+  ],
+  "name": "magic-token",
+  "kind": "param"
+}

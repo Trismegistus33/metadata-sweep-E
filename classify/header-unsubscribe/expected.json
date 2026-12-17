@@ -1,0 +1,18 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "header.leak",
+      "severity": "high",
+      "param": "list-unsubscribe",
+      "rule": "header.unsubscribe",
+      "host": "lists.example.com"
+    }
+  ],
+  "no_raw": [
+    "abc123def456ghi789jkl012mno345pqr"
+  ],
+  "name": "header-unsubscribe",
+  "kind": "header"
+}

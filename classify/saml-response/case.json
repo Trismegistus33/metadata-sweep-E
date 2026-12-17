@@ -1,0 +1,14 @@
+{
+  "kind": "url",
+  "url": "https://sso.example.org/acs?SAMLResponse=PHNhbWxwOlJlc3BvbnNlPjxzYW1sOkFzc2VydGlvbj5sb25nIG9wYXF1ZSBzYW1sIHBheWxvYWQgZm9yIGZpeHR1cmU8L3NhbWw6QXNzZXJ0aW9uPjwvc2FtbHA6UmVzcG9uc2U+&RelayState=rs_6f1e2d3c4b5a69788796a5b4c3d2e1f0",
+  "name": "saml-response",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

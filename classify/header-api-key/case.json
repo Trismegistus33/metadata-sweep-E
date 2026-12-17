@@ -1,0 +1,17 @@
+{
+  "kind": "header",
+  "header": {
+    "name": "X-Api-Key",
+    "value": "not-a-real-key-12345"
+  },
+  "name": "header-api-key",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "header.leak",
+      "severity": "medium",
+      "param": "dkim-signature",
+      "rule": "header.dkim",
+      "host": "example.com"
+    }
+  ],
+  "no_raw": [
+    "AbCdEfGhIjKlMnOpQrStUvWxYz0123456789AbCdEfGhIjKlMnOpQrStUvWxYz"
+  ],
+  "name": "header-dkim",
+  "kind": "header"
+}

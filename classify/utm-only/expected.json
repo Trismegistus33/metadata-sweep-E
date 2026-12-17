@@ -1,0 +1,34 @@
+{
+  "min_findings": 3,
+  "max_findings": 3,
+  "expected": [
+    {
+      "category": "tracking",
+      "severity": "info",
+      "param": "utm_source",
+      "rule": "param.tracking"
+    },
+    {
+      "category": "tracking",
+      "severity": "info",
+      "param": "utm_medium",
+      "rule": "param.tracking"
+    },
+    {
+      "category": "tracking",
+      "severity": "info",
+      "param": "utm_campaign",
+      "rule": "param.tracking"
+    }
+  ],
+  "absent": [
+    {
+      "severity": "critical"
+    },
+    {
+      "severity": "high"
+    }
+  ],
+  "name": "utm-only",
+  "kind": "url"
+}

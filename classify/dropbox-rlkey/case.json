@@ -1,0 +1,14 @@
+{
+  "kind": "url",
+  "url": "https://www.dropbox.com/scl/fi/abc123/report.pdf?rlkey=8k2m4p6q8r0s2t4u6v8w0x2y&dl=0",
+  "name": "dropbox-rlkey",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}

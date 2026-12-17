@@ -1,0 +1,17 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "secret.literal",
+      "severity": "critical",
+      "param": "x",
+      "rule": "value.secret.github"
+    }
+  ],
+  "no_raw": [
+    "ghp_1234567890abcdefghijklmnopqrstuvwxyz"
+  ],
+  "name": "github-token",
+  "kind": "param"
+}

@@ -1,0 +1,17 @@
+{
+  "min_findings": 1,
+  "max_findings": 1,
+  "expected": [
+    {
+      "category": "secret.literal",
+      "severity": "critical",
+      "param": "foo",
+      "rule": "value.secret.aws"
+    }
+  ],
+  "no_raw": [
+    "AKIAIOSFODNN7EXAMPLE"
+  ],
+  "name": "aws-access-key",
+  "kind": "param"
+}

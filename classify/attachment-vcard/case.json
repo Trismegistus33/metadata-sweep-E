@@ -1,0 +1,17 @@
+{
+  "kind": "attachment",
+  "attachment": {
+    "kind": "vcard",
+    "content": "BEGIN:VCARD\r\nVERSION:3.0\r\nFN:Alice Example\r\nEMAIL;TYPE=INTERNET:alice@example.com\r\nTEL;TYPE=CELL:+14155550123\r\nURL:https://example.com/alice\r\nGEO:37.7749;-122.4194\r\nEND:VCARD\r\n"
+  },
+  "name": "attachment-vcard",
+  "ctx": {
+    "source": {
+      "part": "root/1",
+      "header": null,
+      "offset": 128,
+      "mimeDepth": 1,
+      "encoding": "7bit"
+    }
+  }
+}
