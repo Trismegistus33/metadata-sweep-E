@@ -1,0 +1,17 @@
+MIME-Version: 1.0
+Content-Type: multipart/related; boundary="cb"
+Content-Base: https://intranet.example.com/portal/
+Subject: Portal archive
+
+--cb
+Content-Type: text/html; charset=utf-8
+Content-Location: index.html?session=cb-session
+
+<a href="reports/q1?token=cb-tok">Q1</a>
+--cb
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: assets/logo.png
+
+iVBORw0KGgo=
+--cb--

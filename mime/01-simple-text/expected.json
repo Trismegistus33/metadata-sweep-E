@@ -1,0 +1,30 @@
+{
+  "file": "plain.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 1,
+  "truncated": false,
+  "subject": "Quarterly report ready",
+  "from": "Alice Example <alice@example.com>",
+  "headers": {
+    "from": "Alice Example <alice@example.com>",
+    "to": "Bob Example <bob@example.com>",
+    "subject": "Quarterly report ready",
+    "content-type": "text/plain; charset=utf-8"
+  },
+  "partMimes": [
+    "text/plain"
+  ],
+  "charset": "utf-8",
+  "transferEncoding": "7bit",
+  "urls": [
+    "https://reports.example.com/q1?token=abc123&user=alice"
+  ],
+  "textContains": [
+    "The report is at https://reports.example.com/q1?token=abc123&user=alice"
+  ],
+  "warningsInclude": []
+}

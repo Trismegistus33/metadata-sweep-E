@@ -1,0 +1,24 @@
+{
+  "file": "base64.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 1,
+  "truncated": false,
+  "subject": "Shared file",
+  "partMimes": [
+    "text/plain"
+  ],
+  "transferEncoding": "base64",
+  "decodedSize": 95,
+  "urls": [
+    "https://files.example.com/share?token=base64tok&expires=1700000000"
+  ],
+  "textContains": [
+    "Base64 body https://files.example.com/share?token=base64tok&expires=1700000000",
+    "End of message."
+  ],
+  "warningsInclude": []
+}

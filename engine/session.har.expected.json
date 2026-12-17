@@ -1,0 +1,23 @@
+{
+  "kind": "har",
+  "min_parts": 3,
+  "min_urls": 4,
+  "min_findings": 6,
+  "categories": [
+    "auth.token",
+    "auth.state",
+    "cloud.signed",
+    "header.leak",
+    "redirect",
+    "secret.literal"
+  ],
+  "examples": [
+    { "category": "auth.token", "severity": "critical", "param": "access_token", "host": "api.example.com" },
+    { "category": "cloud.signed", "severity": "critical", "param": "X-Amz-Signature", "host": "bucket.s3.amazonaws.com" },
+    { "category": "secret.literal", "severity": "critical", "param": "authorization", "host": "api.example.com" },
+    { "category": "redirect", "severity": "high", "param": "redirect", "host": "uploads.example.com" },
+    { "category": "auth.state", "severity": "medium", "param": "state", "host": "api.example.com" }
+  ],
+  "max_severity": null,
+  "notes": "Three entries: a bearer token, a form post with a nested redirect, and a pre-signed S3 link."
+}

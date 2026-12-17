@@ -1,0 +1,15 @@
+From: alice@example.com
+To: bob@example.com
+Subject: LF only message
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary=lf-boundary
+
+--lf-boundary
+Content-Type: text/plain; charset=utf-8
+
+LF plain https://lf.example.com/page?token=lf1
+--lf-boundary
+Content-Type: text/html; charset=utf-8
+
+<a href="https://lf.example.com/html?token=lf2">LF html</a>
+--lf-boundary--

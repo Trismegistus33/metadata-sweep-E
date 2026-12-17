@@ -1,0 +1,27 @@
+From: Grace <grace@example.net>
+To: Ada <ada@example.com>
+Subject: Fwd: Reset your password
+Date: Wed, 17 Dec 2025 11:00:00 +0000
+Message-ID: <nested-outer@example.net>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix-1"
+
+--mix-1
+Content-Type: text/plain; charset=utf-8
+
+FYI, see below.
+--mix-1
+Content-Type: message/rfc822
+
+From: Service <no-reply@example.com>
+To: Grace <grace@example.net>
+Subject: Reset your password
+Date: Wed, 17 Dec 2025 10:55:00 +0000
+Message-ID: <nested-inner@example.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<a href="https://app.example.com/reset?token=resetNESTED42&amp;email=inner%40example.com">Reset password</a>
+</body></html>
+--mix-1--

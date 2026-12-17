@@ -1,0 +1,40 @@
+{
+  "file": "traffic.har",
+  "sniff": {
+    "kind": "har",
+    "minConfidence": 0.9
+  },
+  "kind": "har",
+  "parts": 3,
+  "truncated": false,
+  "subject": "HAR 1.2",
+  "partMimes": [
+    "application/json",
+    "text/html",
+    "text/plain"
+  ],
+  "partIds": [
+    "root",
+    "root/0",
+    "root/1"
+  ],
+  "harEntries": 2,
+  "harEntriesKept": 2,
+  "postDataContains": [
+    "refresh_token=har-post-2",
+    "https://app.example.com/after?token=har-post-4"
+  ],
+  "urls": [
+    "https://api.example.com/v1/session?token=har-req-1&user=alice",
+    "https://app.example.com/callback?code=har-resp-3",
+    "https://api.example.com/v1/refresh",
+    "https://app.example.com/after?token=har-post-4",
+    "https://app.example.com/login?next=%2Fhome&state=har-resp-5"
+  ],
+  "textContains": [
+    "<a href=\"https://app.example.com/callback?code=har-resp-3\">done</a>",
+    "redirecting",
+    "refresh_token=har-post-2"
+  ],
+  "warningsInclude": []
+}

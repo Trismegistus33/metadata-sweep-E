@@ -1,0 +1,25 @@
+From: Alice <alice@example.com>
+To: Bob <bob@example.com>,
+ Carol <carol@example.com>
+Subject: Quarterly numbers
+ for the board
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+ boundary="fold-boundary"
+Content-Disposition: inline
+
+--fold-boundary
+Content-Type: text/plain; charset="utf-8"
+
+See the attached PDF.
+--fold-boundary
+Content-Type: application/pdf;
+ name*0*=utf-8''quarterly%20;
+ name*1*=report.pdf
+Content-Disposition: attachment;
+ filename*0*=utf-8''quarterly%20;
+ filename*1*=report.pdf
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQK
+--fold-boundary--

@@ -1,0 +1,23 @@
+{
+  "file": "encoded.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 1,
+  "truncated": false,
+  "subject": "Report for Q1 — café",
+  "from": "André <andre@example.com>",
+  "decodedHeaders": {
+    "to": "Böb <bob@example.com>",
+    "x-note": "café and time"
+  },
+  "partMimes": [
+    "text/plain"
+  ],
+  "urls": [
+    "https://notes.example.com/n?token=rfc2047&lang=fr"
+  ],
+  "warningsInclude": []
+}

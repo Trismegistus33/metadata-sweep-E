@@ -1,0 +1,28 @@
+From: <Saved by Blink>
+Subject: Order 42 receipt
+Date: Wed, 17 Dec 2025 09:15:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/related; type="text/html"; boundary="----=_NextPart_01"
+
+------=_NextPart_01
+Content-Type: text/html; charset="utf-8"
+Content-Location: https://shop.example.com/orders/42?session=sessSECRET123
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><link rel=3D"stylesheet" href=3D"https://cdn.example.com/app.css"></head>
+<body><a href=3D"https://shop.example.com/account?reset_token=3DresetSECRET99">Reset password</a>
+<img src=3D"https://pix.example.com/t.gif?order=3D42&amp;email=3Dbuyer%40example.com&amp;utm_source=3Demail" width=3D"1" height=3D"1">
+</body></html>
+------=_NextPart_01
+Content-Type: text/css
+Content-Location: https://cdn.example.com/app.css
+
+body { background: url("https://cdn.example.com/bg.png?cache=abc"); }
+------=_NextPart_01
+Content-Type: application/pdf
+Content-Disposition: attachment; filename="invoice.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKJcTl8uXrp/Og0MTGCjEgMCBvYmoKPDwvVHlwZSAvQ2F0YWxvZyA+PgplbmRvYmoK
+dHJhaWxlcgo8PC9Sb290IDEgMCBSPj4KJSVFT0YK
+------=_NextPart_01--

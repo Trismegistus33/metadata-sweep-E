@@ -1,0 +1,27 @@
+{
+  "file": "partial-combined.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 4,
+  "truncated": false,
+  "subject": "Two partial pieces",
+  "partMimes": [
+    "multipart/mixed",
+    "message/partial",
+    "text/plain",
+    "message/partial"
+  ],
+  "reassembled": true,
+  "reassembledId": "root/0",
+  "nestedSubject": "Split message",
+  "urls": [
+    "https://split.example.com/open?token=partial-secret&step=2"
+  ],
+  "textContains": [
+    "Reassembled link: https://split.example.com/open?token=partial-secret&step=2"
+  ],
+  "warningsInclude": []
+}

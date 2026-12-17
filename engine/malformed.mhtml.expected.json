@@ -1,0 +1,15 @@
+{
+  "kind": "mhtml",
+  "min_parts": 2,
+  "min_urls": 1,
+  "min_findings": 1,
+  "categories": [
+    "auth.token"
+  ],
+  "examples": [
+    { "category": "auth.token", "severity": "critical", "param": "token", "host": "app.example.com" }
+  ],
+  "min_warnings": 1,
+  "max_severity": null,
+  "notes": "No closing boundary and a broken base64 part. The reader must warn and keep what it parsed."
+}

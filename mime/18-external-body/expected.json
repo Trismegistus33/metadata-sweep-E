@@ -1,0 +1,23 @@
+{
+  "file": "external.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 1,
+  "truncated": false,
+  "subject": "Big file",
+  "partMimes": [
+    "message/external-body"
+  ],
+  "externalByRoot": true,
+  "externalAccessType": "URL",
+  "urls": [
+    "https://files.example.com/big.zip?token=ext-1"
+  ],
+  "warningsInclude": [
+    "external-body",
+    "not fetched"
+  ]
+}

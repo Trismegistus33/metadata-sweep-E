@@ -1,0 +1,19 @@
+{
+  "kind": "mhtml",
+  "min_parts": 4,
+  "min_urls": 5,
+  "min_findings": 4,
+  "categories": [
+    "auth.token",
+    "email.action",
+    "pii",
+    "tracking"
+  ],
+  "examples": [
+    { "category": "auth.token", "severity": "critical", "param": "reset_token", "host": "shop.example.com" },
+    { "category": "auth.token", "severity": "critical", "param": "session", "host": "shop.example.com" },
+    { "category": "tracking", "severity": "info", "param": "utm_source", "host": "pix.example.com" }
+  ],
+  "max_severity": null,
+  "notes": "Quoted-printable HTML, a style sheet, and a base64 PDF attachment. Content-Location is a URL too. EvilClassify uses the auth.*/email.action/pii/tracking categories."
+}

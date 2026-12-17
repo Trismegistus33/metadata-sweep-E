@@ -1,0 +1,23 @@
+From: Ada Example <ada@example.com>
+To: Grace <grace@example.net>
+Subject: Your sign-in link
+Date: Tue, 16 Dec 2025 10:00:00 +0000
+Message-ID: <simple-1@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="alt-1"
+
+--alt-1
+Content-Type: text/plain; charset=utf-8
+
+Hello Grace,
+Sign in: https://app.example.com/login?token=abc123SECRETtoken987&next=%2Fsettings
+Unsubscribe: https://prefs.example.com/unsubscribe?email=grace%40example.net&token=unsubTOKEN42
+--alt-1
+Content-Type: text/html; charset=utf-8
+
+<html><body><p>Hello Grace,</p>
+<a href="https://app.example.com/login?token=abc123SECRETtoken987&amp;next=%2Fsettings">Sign in</a>
+<a href="https://prefs.example.com/unsubscribe?email=grace%40example.net&amp;token=unsubTOKEN42">Unsubscribe</a>
+<img src="https://track.example.com/pixel.gif?uid=grace-1&amp;utm_source=email" width="1" height="1">
+</body></html>
+--alt-1--

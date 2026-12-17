@@ -1,0 +1,29 @@
+{
+  "file": "base.mhtml",
+  "sniff": {
+    "kind": "mhtml",
+    "minConfidence": 0.85
+  },
+  "kind": "mhtml",
+  "parts": 3,
+  "truncated": false,
+  "subject": "Portal archive",
+  "partMimes": [
+    "multipart/related",
+    "text/html",
+    "image/png"
+  ],
+  "contentLocations": [
+    "index.html?session=cb-session",
+    "assets/logo.png"
+  ],
+  "resolvedLocations": {
+    "root/0": "https://intranet.example.com/portal/index.html?session=cb-session",
+    "root/1": "https://intranet.example.com/portal/assets/logo.png"
+  },
+  "urls": [
+    "https://intranet.example.com/portal/index.html?session=cb-session",
+    "https://intranet.example.com/portal/assets/logo.png"
+  ],
+  "warningsInclude": []
+}

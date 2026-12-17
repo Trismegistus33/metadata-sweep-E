@@ -1,0 +1,14 @@
+From: Alice Example <alice@example.com>
+To: Bob Example <bob@example.com>
+Subject: Quarterly report ready
+Date: Wed, 1 Jan 2026 09:30:00 +0000
+Message-ID: <plain-001@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hi Bob,
+
+The report is at https://reports.example.com/q1?token=abc123&user=alice for review.
+
+-- 
+Alice

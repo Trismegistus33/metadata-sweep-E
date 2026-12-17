@@ -1,0 +1,22 @@
+{
+  "kind": "http",
+  "min_parts": 1,
+  "min_urls": 2,
+  "min_findings": 5,
+  "categories": [
+    "secret.literal",
+    "header.leak",
+    "pii",
+    "redirect",
+    "auth.token"
+  ],
+  "examples": [
+    { "category": "secret.literal", "severity": "critical", "param": "authorization", "host": "app.example.com" },
+    { "category": "header.leak", "severity": "critical", "param": "cookie", "host": "app.example.com" },
+    { "category": "redirect", "severity": "high", "param": "redirect", "host": "app.example.com" },
+    { "category": "pii", "severity": "medium", "param": "email", "host": "app.example.com" },
+    { "category": "auth.token", "severity": "critical", "param": "password", "host": "app.example.com" }
+  ],
+  "max_severity": null,
+  "notes": "A request with a bearer JWT header, session cookies, a password in the body, and a percent-encoded nested URL. EvilClassify reports header credentials as header.leak/secret.literal rather than auth.session/secret.header."
+}

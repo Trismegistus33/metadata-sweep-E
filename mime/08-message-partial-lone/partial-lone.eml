@@ -1,0 +1,14 @@
+From: system@example.com
+To: user@example.com
+Subject: Part one of two
+MIME-Version: 1.0
+Content-Type: message/partial; id="split-7788@example.com"; number=1; total=2
+
+From: sender@example.com
+To: receiver@example.com
+Subject: Split message
+Date: Sat, 4 Jan 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Reassembled link: https://split.example.com/open?token=

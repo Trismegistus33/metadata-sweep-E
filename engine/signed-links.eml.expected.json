@@ -1,0 +1,17 @@
+{
+  "kind": "eml",
+  "min_parts": 1,
+  "min_urls": 2,
+  "min_findings": 3,
+  "categories": [
+    "cloud.signed",
+    "secret.literal",
+    "auth.token"
+  ],
+  "examples": [
+    { "category": "cloud.signed", "severity": "critical", "param": "X-Amz-Signature", "host": "bucket.s3.amazonaws.com" },
+    { "category": "secret.literal", "severity": "critical", "param": "aws_key", "host": "files.example.com" }
+  ],
+  "max_severity": null,
+  "notes": "A pre-signed S3 link plus a literal-looking AWS key in a mirror link. The AWS value sits in category secret.literal (rule value.secret.aws)."
+}

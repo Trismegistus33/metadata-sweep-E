@@ -1,0 +1,13 @@
+From: Billing <billing@example.com>
+To: Customer <customer@example.org>
+Subject: Your invoice is ready
+Date: Wed, 17 Dec 2025 06:00:00 +0000
+Message-ID: <signed-1@example.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<p>Download your invoice:</p>
+<a href="https://bucket.s3.amazonaws.com/private/report.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAIOSFODNN7EXAMPLE%2F20261217%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261217T000000Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789">Invoice PDF</a>
+<a href="https://files.example.com/get?download=invoice.pdf&amp;aws_key=AKIAIOSFODNN7EXAMPLE">Mirror</a>
+</body></html>

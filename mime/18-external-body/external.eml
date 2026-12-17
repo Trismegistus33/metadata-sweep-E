@@ -1,0 +1,7 @@
+From: archive@example.com
+To: bob@example.com
+Subject: Big file
+MIME-Version: 1.0
+Content-Type: message/external-body; access-type=URL; URL="https://files.example.com/big.zip?token=ext-1"
+
+placeholder body

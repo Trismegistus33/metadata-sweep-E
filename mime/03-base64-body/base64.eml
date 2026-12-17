@@ -1,0 +1,9 @@
+From: files@example.com
+To: bob@example.com
+Subject: Shared file
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+
+QmFzZTY0IGJvZHkgaHR0cHM6Ly9maWxlcy5leGFtcGxlLmNvbS9zaGFyZT90b2tlbj1iYXNlNjR0
+b2smZXhwaXJlcz0xNzAwMDAwMDAwCkVuZCBvZiBtZXNzYWdlLgo=

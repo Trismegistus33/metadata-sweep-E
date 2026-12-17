@@ -1,0 +1,20 @@
+{
+  "kind": "eml",
+  "min_parts": 3,
+  "min_urls": 3,
+  "min_findings": 4,
+  "categories": [
+    "auth.token",
+    "redirect",
+    "pii",
+    "tracking"
+  ],
+  "examples": [
+    { "category": "auth.token", "severity": "critical", "param": "token", "host": "app.example.com" },
+    { "category": "redirect", "severity": "high", "param": "next", "host": "app.example.com" },
+    { "category": "pii", "severity": "medium", "param": "email", "host": "prefs.example.com" },
+    { "category": "tracking", "severity": "info", "param": "utm_source", "host": "track.example.com" }
+  ],
+  "max_severity": null,
+  "notes": "Two alternatives plus the root. The same login link appears in plain and HTML text; it should be counted once."
+}

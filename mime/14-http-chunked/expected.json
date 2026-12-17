@@ -1,0 +1,26 @@
+{
+  "file": "chunked.http",
+  "sniff": {
+    "kind": "http",
+    "minConfidence": 0.9
+  },
+  "kind": "http",
+  "parts": 1,
+  "truncated": false,
+  "http": {
+    "status": 200,
+    "contentType": "application/json",
+    "chunked": true,
+    "url": null
+  },
+  "partMimes": [
+    "application/json"
+  ],
+  "textContains": [
+    "{\"next\":\"https://api.example.com/continue?token=chunk-tok\",\"ok\":true}"
+  ],
+  "urls": [
+    "https://api.example.com/continue?token=chunk-tok"
+  ],
+  "warningsInclude": []
+}

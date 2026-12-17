@@ -1,0 +1,31 @@
+{
+  "file": "folded.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 3,
+  "truncated": false,
+  "subject": "Quarterly numbers for the board",
+  "headers": {
+    "to": "Bob <bob@example.com>, Carol <carol@example.com>",
+    "subject": "Quarterly numbers for the board",
+    "content-type": "multipart/mixed; boundary=\"fold-boundary\""
+  },
+  "partMimes": [
+    "multipart/mixed",
+    "text/plain",
+    "application/pdf"
+  ],
+  "filenameById": {
+    "root/1": "quarterly report.pdf"
+  },
+  "dispositionById": {
+    "root/1": "attachment"
+  },
+  "attachmentById": {
+    "root/1": true
+  },
+  "warningsInclude": []
+}

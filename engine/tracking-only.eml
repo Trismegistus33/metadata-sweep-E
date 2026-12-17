@@ -1,0 +1,12 @@
+From: Shop <shop@example.com>
+To: Customer <customer@example.org>
+Subject: Winter sale
+Date: Wed, 17 Dec 2025 07:30:00 +0000
+Message-ID: <track-1@example.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<a href="https://shop.example.com/sale?utm_source=email&amp;utm_medium=newsletter&amp;utm_campaign=winter&amp;fbclid=abc123">Shop the sale</a>
+<img src="https://track.example.com/o.gif?uid=abc&amp;utm_content=hero" width="1" height="1">
+</body></html>

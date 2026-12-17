@@ -1,0 +1,22 @@
+From: Alice <alice@example.com>
+To: Bob <bob@example.com>
+Subject: Forwarded ticket
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="outer-b"
+
+--outer-b
+Content-Type: text/plain; charset=utf-8
+
+Forwarding the ticket below.
+--outer-b
+Content-Type: message/rfc822
+
+From: support@example.com
+To: alice@example.com
+Subject: Fwd: your ticket
+Date: Fri, 3 Jan 2026 11:22:33 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your ticket: https://nested.example.com/ticket?id=77&token=nestedtok
+--outer-b--

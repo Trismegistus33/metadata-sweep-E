@@ -1,0 +1,49 @@
+{
+  "file": "saved.mhtml",
+  "sniff": {
+    "kind": "mhtml",
+    "minConfidence": 0.85
+  },
+  "kind": "mhtml",
+  "parts": 4,
+  "truncated": false,
+  "subject": "Portal Dashboard",
+  "from": "<Saved by Blink>",
+  "snapshotContentLocation": "https://portal.example.com/dashboard?session=snap-session-1",
+  "partMimes": [
+    "multipart/related",
+    "text/html",
+    "image/png",
+    "text/plain"
+  ],
+  "partIds": [
+    "root",
+    "root/0",
+    "root/1",
+    "root/2"
+  ],
+  "contentLocations": [
+    "https://portal.example.com/dashboard?session=snap-session-1",
+    "file:///C:/Users/alice/AppData/Local/Temp/logo.png",
+    "https://portal.example.com/dashboard?session=snap-session-1"
+  ],
+  "contentIds": [
+    "frame-1@portal",
+    "logo-1@portal"
+  ],
+  "byLocationCounts": {
+    "https://portal.example.com/dashboard?session=snap-session-1": 2
+  },
+  "partTextContains": {
+    "root/0": "<a href=\"https://portal.example.com/account?token=mhtml-tok&tab=security\">Account</a>"
+  },
+  "urls": [
+    "https://portal.example.com/dashboard?session=snap-session-1",
+    "file:///C:/Users/alice/AppData/Local/Temp/logo.png",
+    "https://portal.example.com/account?token=mhtml-tok&tab=security",
+    "https://portal.example.com/dup?token=dup-tok"
+  ],
+  "warningsInclude": [
+    "duplicate Content-Location"
+  ]
+}

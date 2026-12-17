@@ -1,0 +1,22 @@
+{
+  "kind": "eml",
+  "min_parts": 1,
+  "min_urls": 2,
+  "min_findings": 2,
+  "categories": [
+    "tracking"
+  ],
+  "forbidden_categories": [
+    "auth.token",
+    "secret.literal",
+    "cloud.signed",
+    "header.leak",
+    "redirect"
+  ],
+  "examples": [
+    { "category": "tracking", "severity": "info", "param": "utm_source", "host": "shop.example.com" },
+    { "category": "tracking", "severity": "info", "param": "fbclid", "host": "shop.example.com" }
+  ],
+  "max_severity": "low",
+  "notes": "Only campaign and tracking parameters. Header From/To/Message-ID addresses must not be reported as PII parameters."
+}

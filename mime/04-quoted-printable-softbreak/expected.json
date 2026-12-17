@@ -1,0 +1,27 @@
+{
+  "file": "qp.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 1,
+  "truncated": false,
+  "subject": "Verify your account",
+  "partMimes": [
+    "text/plain"
+  ],
+  "transferEncoding": "quoted-printable",
+  "urls": [
+    "https://app.example.com/verify?token=qp-secret-99&next=/home"
+  ],
+  "textContains": [
+    "https://app.example.com/verify?token=qp-secret-99&next=/home",
+    "Thanks,"
+  ],
+  "textExcludes": [
+    "ver=\r\nify",
+    "=3D"
+  ],
+  "warningsInclude": []
+}

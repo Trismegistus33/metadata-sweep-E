@@ -1,0 +1,32 @@
+{
+  "file": "dump.http",
+  "sniff": {
+    "kind": "http",
+    "minConfidence": 0.9
+  },
+  "kind": "http",
+  "parts": 1,
+  "truncated": false,
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "location": "https://app.example.com/redirect?token=header-tok"
+  },
+  "http": {
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "text/html",
+    "chunked": false,
+    "url": null
+  },
+  "partMimes": [
+    "text/html"
+  ],
+  "urls": [
+    "https://app.example.com/redirect?token=header-tok",
+    "/account?token=body-tok"
+  ],
+  "textContains": [
+    "<a href=\"/account?token=body-tok\">Account</a>"
+  ],
+  "warningsInclude": []
+}

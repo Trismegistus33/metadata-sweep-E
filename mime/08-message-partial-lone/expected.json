@@ -1,0 +1,29 @@
+{
+  "file": "partial-lone.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 1,
+  "truncated": false,
+  "subject": "Part one of two",
+  "partMimes": [
+    "message/partial"
+  ],
+  "partialComplete": false,
+  "partialInfo": {
+    "id": "split-7788@example.com",
+    "number": 1,
+    "total": 2,
+    "got": 1,
+    "expected": 2
+  },
+  "warningsInclude": [
+    "message/partial",
+    "incomplete"
+  ],
+  "warningsExclude": [
+    "reassembled"
+  ]
+}

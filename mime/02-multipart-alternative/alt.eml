@@ -1,0 +1,16 @@
+From: Alice <alice@example.com>
+To: Bob <bob@example.com>
+Subject: Weekly digest
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="alt-boundary-42"
+
+This is a multi-part message in MIME format.
+--alt-boundary-42
+Content-Type: text/plain; charset=utf-8
+
+Plain digest: https://digest.example.com/view?id=42
+--alt-boundary-42
+Content-Type: text/html; charset=utf-8
+
+<html><body><a href="https://digest.example.com/open?token=htmlsecret&utm_source=mail">Open digest</a></body></html>
+--alt-boundary-42--

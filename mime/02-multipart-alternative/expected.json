@@ -1,0 +1,34 @@
+{
+  "file": "alt.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 3,
+  "truncated": false,
+  "subject": "Weekly digest",
+  "headers": {
+    "content-type": "multipart/alternative; boundary=\"alt-boundary-42\""
+  },
+  "partMimes": [
+    "multipart/alternative",
+    "text/plain",
+    "text/html"
+  ],
+  "partIds": [
+    "root",
+    "root/0",
+    "root/1"
+  ],
+  "urls": [
+    "https://digest.example.com/view?id=42",
+    "https://digest.example.com/open?token=htmlsecret&utm_source=mail"
+  ],
+  "textContains": [
+    "Plain digest: https://digest.example.com/view?id=42",
+    "href=\"https://digest.example.com/open?token=htmlsecret&utm_source=mail\""
+  ],
+  "preambleContains": "This is a multi-part message in MIME format.",
+  "warningsInclude": []
+}

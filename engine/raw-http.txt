@@ -1,0 +1,9 @@
+POST /api/session HTTP/1.1
+Host: app.example.com
+User-Agent: fixture-client/1.0
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.c2lnbmF0dXJlLWRlbW8
+Cookie: session=abcSESSION99; csrf=csrfSECRET88
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 121
+
+email=user%40example.com&password=hunter2&redirect=https%3A%2F%2Fevil.example%2Fnext%3Ftoken%3DnestedHTTP42

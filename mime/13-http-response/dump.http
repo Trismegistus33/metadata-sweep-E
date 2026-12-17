@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Wed, 01 Jan 2026 12:00:00 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 71
+Set-Cookie: session=abc123; Path=/; HttpOnly
+Location: https://app.example.com/redirect?token=header-tok
+Connection: close
+
+<html><body><a href="/account?token=body-tok">Account</a></body></html>

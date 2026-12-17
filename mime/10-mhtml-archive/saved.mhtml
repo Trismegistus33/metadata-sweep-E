@@ -1,0 +1,28 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://portal.example.com/dashboard?session=snap-session-1
+Subject: Portal Dashboard
+Date: Wed, 1 Jan 2026 12:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/related; type="text/html"; boundary="----MBoundary----"
+
+------MBoundary----
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://portal.example.com/dashboard?session=snap-session-1
+Content-ID: <frame-1@portal>
+
+<html><body><a href=3D"https://portal.example.com/account?token=3Dmhtml-tok&tab=3Dsecurity">Account</a>
+<img src=3D"cid:logo-1@portal"></body></html>
+------MBoundary----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: file:///C:/Users/alice/AppData/Local/Temp/logo.png
+Content-ID: <logo-1@portal>
+
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==
+------MBoundary----
+Content-Type: text/plain; charset=utf-8
+Content-Location: https://portal.example.com/dashboard?session=snap-session-1
+
+Duplicate location copy with a note and https://portal.example.com/dup?token=dup-tok
+------MBoundary------

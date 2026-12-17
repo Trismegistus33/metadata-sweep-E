@@ -1,0 +1,11 @@
+From: alerts@example.com
+To: ops@example.com
+Subject: Broken multipart
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="declared-boundary-77"
+
+--actual-boundary-99
+Content-Type: text/plain; charset=utf-8
+
+The real boundary is wrong, but this URL still matters: https://broken.example.com/leak?token=hidden-22
+--actual-boundary-99--

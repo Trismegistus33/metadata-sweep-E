@@ -1,0 +1,13 @@
+From: app@example.com
+To: bob@example.com
+Subject: Verify your account
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Please confirm: https://app.example.com/ver=
+ify?token=3Dqp-secret-99=
+&next=3D/home
+
+Thanks,  
+the team

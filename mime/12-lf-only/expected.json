@@ -1,0 +1,25 @@
+{
+  "file": "lf.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 3,
+  "truncated": false,
+  "subject": "LF only message",
+  "partMimes": [
+    "multipart/alternative",
+    "text/plain",
+    "text/html"
+  ],
+  "urls": [
+    "https://lf.example.com/page?token=lf1",
+    "https://lf.example.com/html?token=lf2"
+  ],
+  "textContains": [
+    "LF plain https://lf.example.com/page?token=lf1",
+    "<a href=\"https://lf.example.com/html?token=lf2\">LF html</a>"
+  ],
+  "warningsInclude": []
+}

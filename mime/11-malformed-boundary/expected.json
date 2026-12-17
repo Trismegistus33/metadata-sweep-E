@@ -1,0 +1,25 @@
+{
+  "file": "broken.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.85
+  },
+  "kind": "eml",
+  "parts": 2,
+  "truncated": true,
+  "subject": "Broken multipart",
+  "partMimes": [
+    "multipart/mixed",
+    "text/plain"
+  ],
+  "urls": [
+    "https://broken.example.com/leak?token=hidden-22"
+  ],
+  "textContains": [
+    "https://broken.example.com/leak?token=hidden-22"
+  ],
+  "warningsInclude": [
+    "multipart boundary not found",
+    "malformed header line"
+  ]
+}

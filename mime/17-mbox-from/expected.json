@@ -1,0 +1,16 @@
+{
+  "file": "mbox.eml",
+  "sniff": {
+    "kind": "eml",
+    "minConfidence": 0.7
+  },
+  "kind": "eml",
+  "parts": 1,
+  "truncated": false,
+  "subject": "Mbox style",
+  "envelopeFrom": "alice@example.com Mon Jan 5 09:00:00 2026",
+  "urls": [
+    "https://mbox.example.com/x?token=mbox1"
+  ],
+  "warningsInclude": []
+}

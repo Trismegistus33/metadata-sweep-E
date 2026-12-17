@@ -1,0 +1,12 @@
+From: News Desk <news@example.com>
+To: Reader <reader@example.net>
+Subject: Weekly digest
+Date: Wed, 17 Dec 2025 08:00:00 +0000
+Message-ID: <unsub-1@example.com>
+List-Unsubscribe: <https://prefs.example.com/unsub?token=UNSUB123&email=reader%40example.net>, <mailto:unsub@example.com?subject=unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+This week's digest.
+Manage preferences: https://prefs.example.com/prefs?uid=reader-1&token=PREF456

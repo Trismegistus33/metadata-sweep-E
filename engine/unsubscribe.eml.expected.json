@@ -1,0 +1,18 @@
+{
+  "kind": "eml",
+  "min_parts": 1,
+  "min_urls": 3,
+  "min_findings": 4,
+  "categories": [
+    "auth.token",
+    "header.leak",
+    "pii"
+  ],
+  "examples": [
+    { "category": "auth.token", "severity": "critical", "param": "token", "host": "prefs.example.com" },
+    { "category": "header.leak", "severity": "high", "param": "list-unsubscribe", "host": "prefs.example.com" },
+    { "category": "header.leak", "severity": "medium", "param": "list-unsubscribe-post" }
+  ],
+  "max_severity": null,
+  "notes": "List-Unsubscribe carries an https URL and a mailto. The body has a preference link. EvilClassify reports unsubscribe header rules in header.leak."
+}

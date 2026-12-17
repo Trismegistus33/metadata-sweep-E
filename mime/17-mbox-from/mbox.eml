@@ -1,0 +1,9 @@
+From alice@example.com Mon Jan  5 09:00:00 2026
+From: Alice <alice@example.com>
+To: Bob <bob@example.com>
+Subject: Mbox style
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Mbox body https://mbox.example.com/x?token=mbox1
+

@@ -1,0 +1,16 @@
+{
+  "kind": "eml",
+  "min_parts": 4,
+  "min_urls": 1,
+  "min_findings": 2,
+  "categories": [
+    "auth.token",
+    "pii"
+  ],
+  "examples": [
+    { "category": "auth.token", "severity": "critical", "param": "token", "host": "app.example.com" },
+    { "category": "pii", "severity": "medium", "param": "email", "host": "app.example.com" }
+  ],
+  "max_severity": null,
+  "notes": "A message/rfc822 inside multipart/mixed. The inner HTML part must be walked as well as the envelope."
+}

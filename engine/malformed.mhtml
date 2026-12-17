@@ -1,0 +1,13 @@
+MIME-Version: 1.0
+Subject: Saved page (truncated)
+Content-Type: multipart/related; boundary="broken-boundary"
+
+--broken-boundary
+Content-Type: text/html; charset=utf-8
+
+<html><body><a href="https://app.example.com/login?token=brokenSECRET">Login</a></body></html>
+--broken-boundary
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+
+!!!not-base64!!!

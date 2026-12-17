@@ -1,0 +1,9 @@
+From: =?iso-8859-1?Q?Andr=E9?= <andre@example.com>
+To: =?utf-8?B?QsO2Yg==?= <bob@example.com>
+Subject: =?UTF-8?B?UmVwb3J0?= =?UTF-8?Q?_for_Q1_=E2=80=94_caf=C3=A9?=
+X-Note: =?utf-8?Q?caf=C3=A9?= and =?utf-8?Q?time?=
+Date: Thu, 2 Jan 2026 08:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Body at https://notes.example.com/n?token=rfc2047&lang=fr
